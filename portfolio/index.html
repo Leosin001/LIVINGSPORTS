@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&family=Geist:wght@400;500;600&family=Barlow+Condensed:ital,wght@1,800&display=swap">
-<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='32' height='32' rx='8' fill='%233157ff'/%3E%3Cpath d='M9 8v16h8' stroke='%23fff' stroke-width='3.2' fill='none' stroke-linecap='square'/%3E%3Ccircle cx='22' cy='20' r='4' stroke='%23fff' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d0e11'/%3E%3Cpath d='M10 7v17h9' stroke='%23fff' stroke-width='3.6' fill='none'/%3E%3Ccircle cx='23.5' cy='22.2' r='2.4' fill='%233157ff'/%3E%3C/svg%3E">
 <meta property="og:title" content="Leonardo de Souza Oliveira | Sites, tráfego pago e automação">
 <meta property="og:description" content="Sites, landing pages, tráfego pago e automações para negócios locais e de serviço.">
 <meta property="og:type" content="website">
@@ -43,7 +43,7 @@ p{margin:0}
 .hdr{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:24px;padding:14px max(var(--g),env(safe-area-inset-right,0px)) 14px max(var(--g),env(safe-area-inset-left,0px));padding-top:calc(14px + env(safe-area-inset-top,0px));transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
 .hdr.solid{background:rgba(13,14,17,.92);border-color:var(--line)}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--d);font-weight:700;font-size:17px;letter-spacing:-.01em;text-decoration:none;margin-right:auto}
-.logo svg{width:30px;height:30px;flex:none}
+.logo img{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1.5px rgba(255,255,255,.25)}
 .nav{display:flex;gap:26px;font-size:14px;color:var(--mute)}
 .nav a{text-decoration:none;transition:color .2s}.nav a:hover{color:#fff}
 .hdr .btn{min-height:42px;padding:0 18px}
@@ -51,7 +51,7 @@ p{margin:0}
 @media(max-width:420px){.hdr .btn span{display:none}.hdr .btn{width:44px;padding:0}}
 </style>
 <header class="hdr" id="hdr">
-  <a class="logo" href="#topo" aria-label="Leonardo Oliveira, início"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#3157ff"/><path d="M9 8v16h8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="square"/><circle cx="22" cy="20" r="4" stroke="#fff" stroke-width="3" fill="none"/></svg>Leonardo Oliveira</a>
+  <a class="logo" href="#topo" aria-label="Leonardo Oliveira, início"><img src="img/leo-avatar.webp" alt="" width="200" height="200">Leonardo Oliveira</a>
   <nav class="nav" aria-label="Seções">
     <a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#processo">Processo</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
   </nav>
@@ -66,9 +66,7 @@ p{margin:0}
 .hero h1{font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.035em}
 .hero .lead{margin-top:26px;font-size:clamp(17px,1.4vw,19px);color:#c9cbd1;max-width:46ch}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.who{display:flex;align-items:center;gap:14px;margin-bottom:30px;font-size:14px;color:var(--mute);line-height:1.4}
-.who img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px var(--ink),0 0 0 3.5px rgba(255,255,255,.2)}
-.who b{display:block;font-size:16px}
+.who{margin:0 0 26px;font-size:15px;color:var(--mute)}
 .who b{color:#fff;font-weight:600}
 .stack{position:relative;height:min(62vh,560px);perspective:1600px;--mx:0;--my:0}
 .stack .rig{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(8deg + var(--my)*-5deg)) rotateY(calc(-18deg + var(--mx)*9deg));transition:transform .6s var(--ease)}
@@ -90,7 +88,7 @@ p{margin:0}
 </style>
 <section class="hero band" aria-labelledby="h-hero">
   <div class="in" style="margin:0;max-width:640px;justify-self:end;width:100%">
-    <div class="who"><img src="img/leo-avatar.webp" alt="Foto de Leonardo de Souza Oliveira" width="240" height="240"><span><b>Leonardo de Souza Oliveira</b>Sites, tráfego pago e automação</span></div>
+    <p class="who">Leonardo de Souza Oliveira · desenvolvedor de sites e gestor de tráfego</p>
     <h1 id="h-hero">Sites e campanhas para negócios locais.</h1>
     <p class="lead">Desenvolvo o site, coloco as campanhas no ar e organizo o atendimento que vem depois. Os projetos abaixo abrem aqui mesmo, numa janela, no desktop ou no celular.</p>
     <div class="ctas">
@@ -339,7 +337,7 @@ p{margin:0}
 </style>
 <section class="about band" id="sobre" aria-labelledby="h-sobre">
   <div class="in">
-    <figure class="pic" style="margin:0"><img src="img/leo.webp" alt="Leonardo de Souza Oliveira" width="288" height="384" loading="lazy"></figure>
+    <figure class="pic" style="margin:0"><img src="img/leo.webp" alt="Leonardo de Souza Oliveira" width="480" height="640" loading="lazy"></figure>
     <div class="txt">
       <h2 id="h-sobre">Sobre mim</h2>
       <p>Trabalho com marketing digital e desenvolvimento de sites, com foco em negócios locais e prestadores de serviço: estética automotiva, clínicas, restaurantes e comércio local.</p>
