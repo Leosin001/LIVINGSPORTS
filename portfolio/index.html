@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Portfólio Leonardo Oliveira</title>
+<meta name="claude:search" content="Site de portfólio de um desenvolvedor de sites e gestor de tráfego, com foto do autor. O visitante passa por uma galeria 3D de sites em estilo coverflow, controlada pela rolagem, e abre cada projeto numa janela de navegador dentro da página, com versão desktop e celular. Fundo escuro, tipografia grotesca e detalhes em azul cobalto, com serviços, processo, sobre, perguntas e contato.">
+<meta name="description" content="Criação de sites, landing pages, tráfego pago e automações para negócios locais e de serviço. Veja os projetos ao vivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&family=Geist:wght@400;500;600&family=Barlow+Condensed:ital,wght@1,800&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='32' height='32' rx='8' fill='%233157ff'/%3E%3Cpath d='M9 8v16h8' stroke='%23fff' stroke-width='3.2' fill='none' stroke-linecap='square'/%3E%3Ccircle cx='22' cy='20' r='4' stroke='%23fff' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<meta property="og:title" content="Leonardo de Souza Oliveira | Sites, tráfego pago e automação">
+<meta property="og:description" content="Sites, landing pages, tráfego pago e automações para negócios locais e de serviço.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d0e11">
+<style>
+:root{color-scheme:dark;--ink:#0d0e11;--ink2:#16181d;--ink3:#23262d;--paper:#f3f1ec;--paper2:#e4e0d8;--txt:#f3f1ec;--mute:#a3a6ad;--blue:#3157ff;--blue2:#1f3fd6;--line:rgba(255,255,255,.1);--d:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--b:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--g:max(5vw,16px);--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--txt);font:16px/1.6 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.05;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,58px)}
+p{margin:0}
+.band{padding:clamp(72px,10vw,128px) max(var(--g),env(safe-area-inset-right,0px)) clamp(72px,10vw,128px) max(var(--g),env(safe-area-inset-left,0px))}
+.in{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid transparent;transition:transform .25s var(--ease),background .25s,border-color .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--blue);color:#fff}.btn.pri:hover{background:var(--blue2)}
+.btn.out{border-color:rgba(255,255,255,.28)}.btn.out:hover{border-color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ CABEÇALHO ============ -->
+<style>
+.hdr{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:24px;padding:14px max(var(--g),env(safe-area-inset-right,0px)) 14px max(var(--g),env(safe-area-inset-left,0px));padding-top:calc(14px + env(safe-area-inset-top,0px));transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.hdr.solid{background:rgba(13,14,17,.92);border-color:var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--d);font-weight:700;font-size:17px;letter-spacing:-.01em;text-decoration:none;margin-right:auto}
+.logo svg{width:30px;height:30px;flex:none}
+.nav{display:flex;gap:26px;font-size:14px;color:var(--mute)}
+.nav a{text-decoration:none;transition:color .2s}.nav a:hover{color:#fff}
+.hdr .btn{min-height:42px;padding:0 18px}
+@media(max-width:860px){.nav{display:none}}
+@media(max-width:420px){.hdr .btn span{display:none}.hdr .btn{width:44px;padding:0}}
+</style>
+<header class="hdr" id="hdr">
+  <a class="logo" href="#topo" aria-label="Leonardo Oliveira, início"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#3157ff"/><path d="M9 8v16h8" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="square"/><circle cx="22" cy="20" r="4" stroke="#fff" stroke-width="3" fill="none"/></svg>Leonardo Oliveira</a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#processo">Processo</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+  </nav>
+  <a class="btn pri" data-wa="Olá Leonardo! Vi seu portfólio e quero conversar sobre um site." href="https://wa.me/5551996323145" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg><span>WhatsApp</span></a>
+</header>
+
+<main id="topo">
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:clamp(24px,4vw,64px);padding-top:calc(110px + env(safe-area-inset-top,0px));padding-bottom:80px;overflow:hidden;background:var(--ink)}
+.hero h1{font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.035em}
+.hero .lead{margin-top:26px;font-size:clamp(17px,1.4vw,19px);color:#c9cbd1;max-width:46ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.who{display:flex;align-items:center;gap:14px;margin-bottom:30px;font-size:14px;color:var(--mute);line-height:1.4}
+.who img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px var(--ink),0 0 0 3.5px rgba(255,255,255,.2)}
+.who b{display:block;font-size:16px}
+.who b{color:#fff;font-weight:600}
+.stack{position:relative;height:min(62vh,560px);perspective:1600px;--mx:0;--my:0}
+.stack .rig{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(8deg + var(--my)*-5deg)) rotateY(calc(-18deg + var(--mx)*9deg));transition:transform .6s var(--ease)}
+.win{position:absolute;width:78%;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 40px 80px -20px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08);cursor:pointer;transition:box-shadow .3s}
+.win:hover{box-shadow:0 40px 80px -20px rgba(0,0,0,.7),0 0 0 2px var(--blue)}
+.win .bar{height:26px;display:flex;align-items:center;gap:6px;padding:0 10px;background:#1b1d22}
+.win .bar i{width:9px;height:9px;border-radius:50%;background:#3a3d45}
+.win .bar i:nth-child(1){background:#ff5f57}.win .bar i:nth-child(2){background:#febc2e}.win .bar i:nth-child(3){background:#28c840}
+.win .bar u{margin-left:10px;text-decoration:none;font-size:11px;color:#8b8f98;background:#0f1013;border-radius:6px;padding:2px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.win img{width:100%;aspect-ratio:800/506;object-fit:cover;object-position:top}
+.w1{left:0;top:0;transform:translateZ(-160px);animation:fl 9s ease-in-out infinite}
+.w2{left:9%;top:21%;transform:translateZ(-40px);animation:fl 8s ease-in-out -3s infinite}
+.w3{left:17%;top:43%;width:70%;transform:translateZ(90px);animation:fl 10s ease-in-out -6s infinite}
+.phone{position:absolute;right:0;top:2%;width:clamp(120px,22%,170px);border-radius:26px;border:6px solid #1f2127;overflow:hidden;background:#000;box-shadow:0 30px 60px -10px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.08);animation:fl 7s ease-in-out -1s infinite;cursor:pointer;z-index:2}
+.phone:hover{box-shadow:0 30px 60px -10px rgba(0,0,0,.85),0 0 0 2px var(--blue)}
+.phone img{width:100%;height:auto}
+@keyframes fl{50%{translate:0 -14px}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:auto}.stack{height:min(92vw,480px);margin-top:12px}}
+</style>
+<section class="hero band" aria-labelledby="h-hero">
+  <div class="in" style="margin:0;max-width:640px;justify-self:end;width:100%">
+    <div class="who"><img src="img/leo-avatar.webp" alt="Foto de Leonardo de Souza Oliveira" width="240" height="240"><span><b>Leonardo de Souza Oliveira</b>Sites, tráfego pago e automação</span></div>
+    <h1 id="h-hero">Sites e campanhas para negócios locais.</h1>
+    <p class="lead">Desenvolvo o site, coloco as campanhas no ar e organizo o atendimento que vem depois. Os projetos abaixo abrem aqui mesmo, numa janela, no desktop ou no celular.</p>
+    <div class="ctas">
+      <a class="btn pri" href="#projetos">Ver os projetos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn out" data-wa="Olá Leonardo! Quero um orçamento de site para o meu negócio." href="https://wa.me/5551996323145" target="_blank" rel="noopener">Pedir orçamento</a>
+    </div>
+  </div>
+  <div class="stack" id="stack" aria-label="Prévia de três projetos; toque para abrir">
+    <div class="rig">
+      <div class="win w1" data-open="obsidian" role="button" tabindex="0" aria-label="Abrir Obsidian Auto Studio"><div class="bar"><i></i><i></i><i></i><u>obsidian-auto-studio.vercel.app</u></div><img src="img/obsidian-d.webp" alt="" width="800" height="506"></div>
+      <div class="win w2" data-open="vertice" role="button" tabindex="0" aria-label="Abrir Vértice Estética"><div class="bar"><i></i><i></i><i></i><u>landing-page-est-tica-automotiva-60.vercel.app</u></div><img src="img/vertice-d.webp" alt="" width="800" height="506"></div>
+      <div class="win w3" data-open="elite" role="button" tabindex="0" aria-label="Abrir Elite Auto Estética"><div class="bar"><i></i><i></i><i></i><u>site-animado-premium.vercel.app</u></div><img src="img/elite-d.webp" alt="" width="800" height="506"></div>
+    </div>
+    <div class="phone" data-open="chaveiro" role="button" tabindex="0" aria-label="Abrir Chaveiro Osório 24h no celular"><img src="img/chaveiro-m.webp" alt="" width="780" height="1688"></div>
+  </div>
+</section>
+
+<!-- ============ PROJETOS (GALERIA 3D) ============ -->
+<style>
+.gal{position:relative;height:calc(100svh + var(--n,7) * 60svh)}
+.stage{position:sticky;top:0;height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:calc(84px + env(safe-area-inset-top,0px)) var(--g) 26px;overflow:hidden;background:var(--ink)}
+.ghead{display:flex;align-items:end;justify-content:space-between;gap:20px;max-width:1240px;width:100%;margin-inline:auto}
+.ghead p{color:var(--mute);font-size:15px;max-width:52ch;margin-top:10px}
+.count{font-family:var(--d);font-weight:700;font-size:clamp(28px,3.4vw,44px);white-space:nowrap;font-variant-numeric:tabular-nums}
+.count small{font-size:.5em;color:var(--mute)}
+.scene{position:relative;perspective:1500px;display:grid;place-items:center;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.scene.drag{cursor:grabbing}
+.ring{position:relative;width:var(--cw);aspect-ratio:800/532;transform-style:preserve-3d}
+.card{position:absolute;inset:0;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 50px 90px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.1);will-change:transform,opacity;transform-origin:50% 50%}
+.card .bar{height:28px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#1b1d22}
+.card .bar i{width:10px;height:10px;border-radius:50%;background:#3a3d45}
+.card .bar i:nth-child(1){background:#ff5f57}.card .bar i:nth-child(2){background:#febc2e}.card .bar i:nth-child(3){background:#28c840}
+.card .bar u{margin-left:12px;text-decoration:none;font-size:12px;color:#8b8f98;background:#0f1013;border-radius:6px;padding:3px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .shot{position:relative;height:calc(100% - 28px);overflow:hidden}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.card .im-m{display:none}
+@media(max-width:699px){.ring{aspect-ratio:390/780}.card{border-radius:30px;box-shadow:0 40px 70px -25px rgba(0,0,0,.9),0 0 0 6px #1f2127}.card .bar{display:none}.card .shot{height:100%}.card .im-m{display:block}.card .im-d,.card .lsp{display:none}.card .open{left:50%;right:auto;translate:-50% 0;bottom:18px}}
+.card .shade{position:absolute;inset:0;background:#05060a;pointer-events:none;opacity:0;transition:opacity .2s}
+.card .open{position:absolute;right:14px;bottom:14px;opacity:0;transform:translateY(8px);transition:.3s var(--ease);pointer-events:none}
+.card.on .open{opacity:1;transform:none;pointer-events:auto}
+.card.on{cursor:zoom-in}
+.ginfo{max-width:1240px;width:100%;margin:22px auto 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:end}
+.ginfo h3{font-size:clamp(24px,2.8vw,36px)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{font-size:13px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.07);color:#d5d7dc;white-space:nowrap}
+.chip.st{background:rgba(49,87,255,.18);color:#b9c6ff}
+.chip.demo{background:rgba(255,255,255,.07);color:#c9ccd2;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.gbtns{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:end}
+.arrow{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.22);transition:.2s}
+.arrow:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.arrow svg{width:20px;height:20px}
+.idx{grid-column:1/-1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 0 2px}
+.idx::-webkit-scrollbar{display:none}
+.idx button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;font-size:13px;color:var(--mute);border:1px solid var(--line);transition:.25s}
+.idx button[aria-current="true"]{color:#fff;border-color:var(--blue);background:rgba(49,87,255,.16)}
+.ginfo .fade{transition:opacity .25s}
+.ginfo .fade.out{opacity:0}
+.note{font-size:13px;color:var(--mute)}
+@media(max-width:700px){.ginfo{grid-template-columns:minmax(0,1fr)}.gbtns{justify-content:start}.ghead p{display:none}.stage{padding-top:calc(76px + env(safe-area-inset-top,0px))}}
+@media (prefers-reduced-motion:reduce){.gal{height:auto}.stage{position:relative;height:auto;min-height:100svh}}
+</style>
+<section class="gal" id="projetos" aria-labelledby="h-proj">
+  <div class="stage" id="stage">
+    <div class="ghead">
+      <div>
+        <h2 id="h-proj">Projetos</h2>
+        <p>Role, arraste ou use as setas para passar pelos sites. Toque no que estiver na frente para abrir a prévia numa janela.</p>
+      </div>
+      <div class="count" aria-live="polite"><span id="cnum">1</span><small id="ctot"></small></div>
+    </div>
+    <div class="scene" id="scene"><div class="ring" id="ring"></div></div>
+    <div class="ginfo">
+      <div class="fade" id="gtxt">
+        <h3 id="gname"></h3>
+        <div class="meta" id="gmeta"></div>
+      </div>
+      <div class="gbtns">
+        <button class="arrow" id="prev" aria-label="Projeto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="arrow" id="next" aria-label="Próximo projeto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+        <button class="btn pri" id="gopen">Abrir prévia</button>
+      </div>
+      <div class="idx" id="idx" aria-label="Escolher projeto"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AVISO HONESTO ============ -->
+<style>
+.honest{background:var(--ink2);border-block:1px solid var(--line)}
+.honest .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px 64px;align-items:start}
+.honest h2{font-size:clamp(26px,3vw,38px)}
+.honest p{color:#c9cbd1;font-size:17px;max-width:62ch}
+.honest p+p{margin-top:14px}
+@media(max-width:800px){.honest .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="honest band" aria-labelledby="h-hon" style="padding-block:clamp(56px,7vw,88px)">
+  <div class="in">
+    <h2 id="h-hon">Sobre os projetos</h2>
+    <div>
+      <p>Parte destes sites são modelos de demonstração que construí do zero para mostrar o padrão de trabalho em cada segmento. Cada um está identificado como tal.</p>
+      <p>Estrutura, texto, design e código são feitos por mim. O seu site segue o mesmo padrão, com as informações e as fotos do seu negócio.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVIÇOS ============ -->
+<style>
+.svc{background:var(--paper);color:#14151a}
+.svc .top{max-width:720px;margin-bottom:clamp(36px,5vw,56px)}
+.svc .top p{color:#4a4d55;font-size:18px;margin-top:16px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sv{background:#fff;border-radius:16px;padding:28px 26px 30px;display:grid;align-content:start;gap:14px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 0 0 1px rgba(20,21,26,.07)}
+.sv h3{font-size:24px}
+.sv > p{color:#4a4d55;font-size:16px}
+.sv ul{list-style:none;padding:14px 0 0;margin:0;display:grid;gap:10px;border-top:1px solid #e6e3dc}
+.sv li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;font-size:15px;color:#25272d}
+.sv li::before{content:"";width:12px;height:12px;margin-top:6px;border-radius:3px;background:var(--blue)}
+.ic{width:44px;height:44px;border-radius:12px;background:#eef1ff;color:var(--blue2);display:grid;place-items:center}
+.ic svg{width:22px;height:22px}
+.apps-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:clamp(40px,5vw,56px) 0 18px;flex-wrap:wrap}
+.apps-h h3{font-size:22px}
+.apps-h p{color:#4a4d55;font-size:15px;max-width:52ch}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.app{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:16px;overflow:hidden;background:#0d0e11;color:#fff;text-decoration:none;transition:transform .3s var(--ease)}
+.app:hover{transform:translateY(-3px)}
+.app img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.app div{padding:20px;font-size:14px;color:#b9bcc3;display:grid;align-content:center;gap:6px}
+.app b{color:#fff;font-size:17px;font-family:var(--d)}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}.apps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.app{grid-template-columns:minmax(0,1fr)}.app img{aspect-ratio:16/9;height:auto}}
+</style>
+<section class="svc band" id="servicos" aria-labelledby="h-svc">
+  <div class="in">
+    <div class="top">
+      <h2 id="h-svc">Serviços</h2>
+      <p>Posso cuidar de uma parte ou do caminho inteiro: o site, as campanhas que levam gente até ele e o atendimento que vem depois.</p>
+    </div>
+    <div class="cols">
+      <div class="sv">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></span>
+        <h3>Sites e landing pages</h3>
+        <p>One-page, site institucional ou página de venda, com estrutura e texto escritos para o seu segmento.</p>
+        <ul>
+          <li>Versão para celular e desktop, carregamento rápido</li>
+          <li>Botões de WhatsApp com mensagem pronta por serviço</li>
+          <li>SEO local: Google Meu Negócio, mapa e descrição</li>
+          <li>Avaliações do Google e Instagram integrados</li>
+        </ul>
+      </div>
+      <div class="sv">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span>
+        <h3>Tráfego pago</h3>
+        <p>Campanhas de aquisição para levar o público certo até a página e acompanhar o que vira contato.</p>
+        <ul>
+          <li>Estrutura e gestão de campanhas</li>
+          <li>Texto e criativos para anúncio</li>
+          <li>Testes A/B e otimização</li>
+          <li>Leitura de métricas e relatório</li>
+        </ul>
+      </div>
+      <div class="sv">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></span>
+        <h3>Sistemas e automações</h3>
+        <p>Para quando o gargalo está na operação: tarefas repetidas, ferramentas que não conversam, dados espalhados.</p>
+        <ul>
+          <li>Integrações entre ferramentas via API</li>
+          <li>Painéis de acompanhamento</li>
+          <li>Tracking: UTMs, pixels e tags</li>
+          <li>Atendimento automatizado com IA</li>
+        </ul>
+      </div>
+    </div>
+    <div class="apps-h"><h3>Sistemas que uso no dia a dia</h3><p>Feitos por mim e em uso, com login e dados salvos na nuvem.</p></div>
+    <div class="apps">
+      <a class="app" href="https://financesave.vercel.app" target="_blank" rel="noopener"><img src="img/finance-d.webp" alt="Tela de entrada do app de controle financeiro" width="800" height="500" loading="lazy"><div><b>Controle financeiro</b>Mesma conta no celular e no computador.</div></a>
+      <a class="app" href="https://precificacao-de-produtos-six.vercel.app" target="_blank" rel="noopener"><img src="img/preco-d.webp" alt="Tela de entrada do sistema de precificação" width="800" height="500" loading="lazy"><div><b>Precificação de produtos</b>Taxas, fornecedores e envio de preços para a Shopify.</div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CICLO ============ -->
+<style>
+.loop{background:var(--blue);color:#fff}
+.loop h2{max-width:22ch}
+.cyc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(32px,4vw,48px)}
+.cyc > div{padding-top:20px;border-top:2px solid rgba(255,255,255,.4)}
+.cyc b{display:block;font-family:var(--d);font-size:20px;line-height:1.2;margin-bottom:8px}
+.cyc p{color:rgba(255,255,255,.86);font-size:16px;max-width:36ch}
+@media(max-width:760px){.cyc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="loop band" aria-labelledby="h-loop">
+  <div class="in">
+    <h2 id="h-loop">Um responsável do anúncio ao atendimento.</h2>
+    <div class="cyc">
+      <div><b>O anúncio traz visitas, mas ninguém chama</b><p>Ajusto a página: ordem dos argumentos, prova e botões.</p></div>
+      <div><b>A página converte, mas falta volume</b><p>Ajusto a campanha: público, criativo e orçamento.</p></div>
+      <div><b>Os contatos chegam e a operação não dá conta</b><p>Automatizo o atendimento, as integrações e os relatórios.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESSO ============ -->
+<style>
+.proc .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:clamp(36px,5vw,60px);counter-reset:s}
+.step{position:relative;padding-top:34px}
+.step::before{content:"";position:absolute;top:8px;left:0;right:-20px;height:2px;background:var(--ink3)}
+.step:last-child::before{right:0}
+.step::after{content:"";position:absolute;top:2px;left:0;width:14px;height:14px;border-radius:50%;background:var(--ink);border:2px solid var(--blue)}
+.step:first-child::after{background:var(--blue)}
+.step b{display:block;font-family:var(--d);font-size:22px;margin-bottom:8px}
+.step p{color:var(--mute);font-size:15px}
+.proc .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end}
+.proc .top p{color:var(--mute);font-size:17px;max-width:50ch}
+@media(max-width:860px){.proc .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.proc .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.proc .steps{grid-template-columns:minmax(0,1fr)}.step::before{right:0}}
+</style>
+<section class="proc band" id="processo" aria-labelledby="h-proc">
+  <div class="in">
+    <div class="top">
+      <h2 id="h-proc">Como trabalho</h2>
+      <p>Antes do visual vem o entendimento do negócio: quem compra, o que pesa na decisão e qual o caminho até o contato.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><b>Diagnóstico</b><p>Entendo o negócio, quem é o cliente dele e qual o caminho até a venda.</p></div>
+      <div class="step"><b>Estrutura e copy</b><p>Defino as seções, a ordem dos argumentos e escrevo o texto.</p></div>
+      <div class="step"><b>Construção</b><p>Desenvolvimento, celular e desktop, SEO básico e site no ar com link funcionando.</p></div>
+      <div class="step"><b>Medição e ajuste</b><p>O que é clicado, o que é ignorado, o que muda. Com campanha, se fizer sentido.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<style>
+.about{background:var(--ink2);border-top:1px solid var(--line)}
+.about .in{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px 64px;align-items:start}
+.pic{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:#000}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.pic figcaption{position:absolute;left:12px;bottom:12px;right:12px;font-size:13px;color:#fff;background:rgba(13,14,17,.78);padding:8px 12px;border-radius:10px}
+.about .txt p{color:#c9cbd1;font-size:17px;max-width:62ch;margin-top:16px}
+.about .txt h2+p{margin-top:22px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:34px}
+.skills b{display:block;font-size:14px;color:var(--mute);font-weight:500;margin-bottom:10px}
+.skills .meta{margin:0}
+.skills > div:last-child{grid-column:1/-1}
+@media(max-width:860px){.about .in{grid-template-columns:minmax(0,1fr)}.pic{max-width:320px}.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about band" id="sobre" aria-labelledby="h-sobre">
+  <div class="in">
+    <figure class="pic" style="margin:0"><img src="img/leo.webp" alt="Leonardo de Souza Oliveira" width="288" height="384" loading="lazy"></figure>
+    <div class="txt">
+      <h2 id="h-sobre">Sobre mim</h2>
+      <p>Trabalho com marketing digital e desenvolvimento de sites, com foco em negócios locais e prestadores de serviço: estética automotiva, clínicas, restaurantes e comércio local.</p>
+      <p>Antes disso, passei quatro anos no Tribunal de Justiça do Rio Grande do Sul, lidando com prazos, documentos sensíveis e processos que não admitem erro. Levo esse cuidado para cada projeto: prazo combinado e revisão antes da entrega.</p>
+      <div class="skills">
+        <div><b>Sites e desenvolvimento</b><div class="meta"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Tailwind CSS</span><span class="chip">HTML/CSS/JS</span><span class="chip">Vercel</span><span class="chip">Supabase</span><span class="chip">SEO local</span></div></div>
+        <div><b>Marketing e conversão</b><div class="meta"><span class="chip">Tráfego pago</span><span class="chip">Copywriting</span><span class="chip">Criativos e vídeo</span><span class="chip">Testes A/B</span><span class="chip">UTMs, pixels e tags</span></div></div>
+        <div><b>Formação</b><div class="meta"><span class="chip">Tráfego Pago, Bequest Academy (2026)</span><span class="chip">Gestão de Projetos, Junior Achievement RS (2022)</span><span class="chip">Innovation Camp, Junior Achievement RS (2020)</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<style>
+.faq .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 72px}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:64px;font-size:18px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:12px;height:12px;flex:none;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg) translateY(-3px);transition:transform .3s}
+details[open] summary::after{transform:rotate(225deg)}
+details p{color:#c9cbd1;padding:0 0 22px;max-width:62ch}
+details p+p{margin-top:-10px}
+@media(max-width:800px){.faq .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="faq band" aria-labelledby="h-faq">
+  <div class="in">
+    <h2 id="h-faq">Perguntas frequentes</h2>
+    <div>
+      <details><summary>O que está incluso no valor do projeto?</summary><p>Estrutura, copy, design, desenvolvimento, versão para celular e desktop, SEO básico e publicação. Você recebe o site no ar, funcionando, com o link pronto para divulgar.</p></details>
+      <details><summary>E o domínio próprio?</summary><p>O endereço suaempresa.com.br não entra no valor do projeto: ele é registrado em nome do seu negócio e tem renovação anual. É um ativo seu.</p><p>Dá para resolver de dois jeitos: tudo na sua conta, eu configuro e entrego funcionando; ou um plano mensal comigo, que cobre domínio, hospedagem, certificado, monitoramento, backup e pequenos ajustes. Os custos de domínio e hospedagem vêm no orçamento sem margem embutida.</p></details>
+      <details><summary>Dá para começar sem domínio?</summary><p>Dá. O site vai ao ar num endereço técnico temporário e funciona igual. Só passa menos credibilidade em cartão e anúncio, o Google trata pior na busca local e você fica sem e-mail profissional. Para validar no curto prazo, resolve.</p></details>
+      <details><summary>Você faz só o site, sem o tráfego?</summary><p>Faço. Site, tráfego e automação podem ser contratados separados. A vantagem de juntar é que o ajuste acontece num lugar só.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<style>
+.cta{background:var(--paper);color:#14151a;position:relative;overflow:hidden}
+.cta h2{font-size:clamp(40px,6vw,84px);letter-spacing:-.04em;line-height:1;max-width:12ch}
+.cta .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px 64px;align-items:end}
+.cta .lead{font-size:18px;color:#3d4048;margin-top:22px;max-width:44ch}
+.cta .btn.pri{margin-top:30px;min-height:56px;padding:0 28px;font-size:16px}
+.links{display:grid;gap:0}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-top:1.5px solid #14151a;text-decoration:none;font-weight:600;font-size:17px;transition:padding .25s var(--ease)}
+.links a:hover{padding-left:8px;color:var(--blue2)}
+.links a span{font-weight:400;color:#5a5d66;font-size:15px;overflow-wrap:anywhere;text-align:right}
+@media(max-width:800px){.cta .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="cta band" id="contato" aria-labelledby="h-cta">
+  <div class="in grid">
+    <div>
+      <h2 id="h-cta">Peça um orçamento</h2>
+      <p class="lead">Respondo em até 24 horas. Para agilizar, conte o segmento do seu negócio e o que você precisa agora.</p>
+      <a class="btn pri" data-wa="Olá Leonardo! Vi seu portfólio. Meu negócio é de [nicho] e preciso de [site / tráfego / automação]." href="https://wa.me/5551996323145" target="_blank" rel="noopener">Chamar no WhatsApp · (51) 99632-3145</a>
+    </div>
+    <div class="links">
+      <a href="mailto:leonardodesouzadeoliveira9@gmail.com">E-mail <span>leonardodesouzadeoliveira9@gmail.com</span></a>
+      <a href="https://www.instagram.com/leo.dsdo" target="_blank" rel="noopener">Instagram <span>@leo.dsdo</span></a>
+      <a href="https://www.linkedin.com/in/leonado01" target="_blank" rel="noopener">LinkedIn <span>in/leonado01</span></a>
+      <a href="https://www.fiverr.com/s/EgBjkg7" target="_blank" rel="noopener">Fiverr <span>perfil</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.ftr{padding:28px var(--g) calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+<footer class="ftr"><span>© 2026 Leonardo de Souza Oliveira</span><span>Sites, tráfego pago e automação</span></footer>
+
+<!-- ============ JANELA DE PRÉVIA ============ -->
+<style>
+.ov{position:fixed;inset:0;z-index:100;background:rgba(5,6,9,.78);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px 16px;opacity:0;transition:opacity .3s}
+.ov.show{opacity:1}
+.ov[hidden]{display:none}
+.wnd{position:relative;width:min(1320px,100%);height:min(860px,100%);display:grid;grid-template-rows:44px minmax(0,1fr);border-radius:14px;overflow:hidden;background:#111216;box-shadow:0 60px 120px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.12)}
+.wnd.max{width:100%;height:100%;border-radius:10px}
+.tb{display:flex;align-items:center;gap:10px;padding:0 10px 0 14px;background:#1b1d22;border-bottom:1px solid var(--line);cursor:grab;touch-action:none}
+.tb.drag{cursor:grabbing}
+.lights{display:flex;gap:8px}
+.lights button{width:14px;height:14px;border-radius:50%;padding:0;position:relative}
+.lights button::before{content:"";position:absolute;inset:-12px}
+.lights .r{background:#ff5f57}.lights .y{background:#febc2e}.lights .g{background:#28c840}
+.url{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;height:30px;margin:0 6px;border-radius:8px;background:#0f1013;color:#aeb2bb;font-size:13px;padding:0 12px}
+.url span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.url svg{width:13px;height:13px;flex:none}
+.seg2{display:flex;background:#0f1013;border-radius:8px;padding:3px}
+.seg2 button{height:30px;padding:0 12px;border-radius:6px;font-size:13px;color:#aeb2bb;display:flex;align-items:center;gap:6px}
+.seg2 button svg{width:15px;height:15px}
+.seg2 button[aria-pressed="true"]{background:#2a2d35;color:#fff}
+.tbtn{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;color:#aeb2bb}
+.tbtn:hover{background:#2a2d35;color:#fff}
+.tbtn svg{width:17px;height:17px}
+.body{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0}
+.vp{position:relative;min-height:0;overflow:hidden;background:#07080a;display:grid;place-items:center}
+.vp iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff;opacity:0;transition:opacity .4s}
+.vp.loaded iframe{opacity:1}
+.vp .still{position:absolute;inset:0;overflow:auto;opacity:1;transition:opacity .4s}
+.vp .still img{width:100%;height:auto}
+.vp.loaded .still{opacity:0;pointer-events:none}
+.load{position:absolute;left:50%;bottom:18px;translate:-50% 0;font-size:13px;color:#fff;background:rgba(0,0,0,.7);padding:6px 14px;border-radius:999px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.load::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;animation:sp 1s linear infinite}
+.vp.loaded .load{display:none}
+.load.static::before{display:none}
+@keyframes sp{to{transform:rotate(1turn)}}
+.ph{position:relative;width:390px;height:844px;border-radius:44px;border:10px solid #1f2127;background:#000;overflow:hidden;box-shadow:0 30px 70px -20px rgba(0,0,0,.9);transform-origin:center;flex:none}
+.ph iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+.ph img,.ph video{width:100%;height:100%;object-fit:cover;object-position:top}
+.ph::after{content:"";position:absolute;top:10px;left:50%;translate:-50% 0;width:96px;height:26px;border-radius:20px;background:#000;z-index:2}
+.side{border-left:1px solid var(--line);overflow:auto;padding:26px 24px;display:grid;align-content:start;gap:16px}
+.side h3{font-size:28px}
+.side .meta{margin:0}
+.side p{color:#c9cbd1;font-size:15px}
+.side ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.side li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;font-size:14px;color:#d5d7dc}
+.side li::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--blue);margin-top:6px}
+.side .btn{width:100%}
+.side .k{font-size:13px;color:var(--mute)}
+.pnav{display:flex;gap:8px}
+.pnav button{flex:1;min-height:44px;border-radius:10px;border:1px solid var(--line);font-size:14px;color:#c9cbd1}
+.pnav button:hover{border-color:#fff;color:#fff}
+@media(max-width:900px){.body{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.side{border-left:0;border-top:1px solid var(--line);max-height:34vh;padding:18px}.side h3{font-size:22px}.wnd{height:100%}}
+@media(max-width:560px){.seg2 button span{display:none}.url{display:none}.tb{justify-content:space-between}}
+</style>
+<div class="ov" id="ov" hidden>
+  <div class="wnd" id="wnd" role="dialog" aria-modal="true" aria-labelledby="wname">
+    <div class="tb" id="tb">
+      <div class="lights"><button class="r" id="wclose" aria-label="Fechar janela"></button><button class="y" id="wmin" aria-label="Fechar janela"></button><button class="g" id="wmax" aria-label="Maximizar janela"></button></div>
+      <div class="url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span id="wurl"></span></div>
+      <div class="seg2" role="group" aria-label="Tamanho da tela">
+        <button id="mdesk" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span>Desktop</span></button>
+        <button id="mmob" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span>Celular</span></button>
+      </div>
+      <a class="tbtn" id="wext" href="#" target="_blank" rel="noopener" aria-label="Abrir site numa aba nova"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+      <button class="tbtn" id="wx" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="body">
+      <div class="vp" id="vp"></div>
+      <aside class="side">
+        <div><h3 id="wname"></h3><div class="meta" id="wmeta" style="margin-top:10px"></div></div>
+        <p id="wlead"></p>
+        <ul id="wpts"></ul>
+        <div class="meta" id="wstack"></div>
+        <div style="display:grid;gap:10px">
+          <a class="btn pri" id="wwant" href="#" target="_blank" rel="noopener">Quero um site assim</a>
+          <a class="btn out" id="wvisit" href="#" target="_blank" rel="noopener">Visitar o site</a>
+        </div>
+        <div class="pnav"><button id="wprev">Anterior</button><button id="wnext">Próximo</button></div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<!-- Poster da Living Sports (sem link público ainda) -->
+<style>
+.lsp{position:relative;width:100%;height:100%;background:#0a0a0a center/cover no-repeat;display:flex;flex-direction:column;justify-content:flex-end;padding:7% 7% 8%;color:#fff;overflow:hidden}
+.lsp::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.55) 55%,rgba(10,10,10,.15) 100%)}
+.lsp > *{position:relative}
+.lsp .nm{position:absolute;top:6%;left:7%;font:italic 800 clamp(12px,1.6vw,20px)/1 "Barlow Condensed",sans-serif;letter-spacing:.02em;text-transform:uppercase}
+.lsp .nm b{color:#E8582A}
+.lsp .t{font:italic 800 clamp(26px,5.4vw,64px)/.9 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;max-width:9ch}
+.lsp .t b{color:#E8582A}
+.lsp .s{font-size:clamp(10px,1.1vw,14px);color:#cfcfcf;margin-top:3%;max-width:40ch}
+.lsp .c{margin-top:5%;display:inline-flex;align-self:flex-start;background:#E8582A;color:#0a0a0a;font-weight:600;font-size:clamp(10px,1.1vw,14px);padding:.8em 1.4em;border-radius:4px}
+</style>
+
+<script>
+{
+const WA = "https://wa.me/5551996323145";
+const waLink = m => `${WA}?text=${encodeURIComponent(m)}`;
+document.querySelectorAll("[data-wa]").forEach(a => a.href = waLink(a.dataset.wa));
+
+/* ---------- Projetos: edite aqui ---------- */
+const P = [
+  { id:"elite", name:"Elite Auto Estética", seg:"Estética automotiva", type:"One-page premium", status:"Modelo de demonstração",
+    url:"https://site-animado-premium.vercel.app", d:"img/elite-d.webp", m:null,
+    stack:["HTML/CSS/JS","Animação por scroll","Vercel"],
+    lead:"Abertura cinematográfica com a marca carregando antes do conteúdo e uma narrativa por rolagem em que cada serviço vira um capítulo.",
+    pts:["Tela de abertura com a marca","Capítulos: lavagem, proteção, interior e precisão","Um único CTA: agendar avaliação"] },
+  { id:"obsidian", name:"Obsidian Auto Studio", seg:"Estética automotiva", type:"One-page premium", status:"Modelo de demonstração",
+    url:"https://obsidian-auto-studio-4199cd48-e619.vercel.app", d:"img/obsidian-d.webp", m:"img/obsidian-m.webp",
+    stack:["Next.js","v0","Animação por scroll","Vercel"],
+    lead:"PPF, vitrificação e correção de pintura em serviços de R$ 3.000 a R$ 15.000+. O site comunica exclusividade antes de falar de preço.",
+    pts:["Tom técnico: laudo e garantia documentada","CTA de avaliação técnica, não de orçamento","Quatro procedimentos explicados um a um"] },
+  { id:"living", name:"Living Sports", seg:"Comércio local · loja esportiva", type:"Site com vitrine", status:"Em desenvolvimento",
+    url:"", poster:"ls/hero.jpg", video:"ls/chuteiras.mp4", vposter:"ls/chuteiras.jpg",
+    stack:["HTML/CSS/JS","Vitrine 3D em vídeo","Catálogo com filtros"],
+    lead:"Moda fitness e artigos esportivos em Terra de Areia/RS. Coleções em vídeo vertical e pedido pelo WhatsApp já com produto e tamanho.",
+    pts:["Seletor de coleções em vídeo 9:16 com rolagem em 3D","Filtros por tipo, esporte, marca e numeração","Mensagem do WhatsApp montada com o produto escolhido"] },
+  { id:"chaveiro", name:"Chaveiro Osório 24h", seg:"Serviços · emergência", type:"Landing page", status:"Modelo de demonstração",
+    url:"https://site-chaveiro-woad.vercel.app", d:"img/chaveiro-d.webp", m:"img/chaveiro-m.webp",
+    stack:["HTML/CSS/JS","Vercel"],
+    lead:"Para quem está trancado do lado de fora: urgência no topo, WhatsApp e telefone na primeira tela, avaliações logo abaixo.",
+    pts:["Dois caminhos de contato na primeira dobra","Status de atendimento 24h","Avaliações do Google como prova"] },
+  { id:"vertice", name:"Vértice Estética", seg:"Estética automotiva", type:"Landing page", status:"Modelo de demonstração",
+    url:"https://landing-page-est-tica-automotiva-60.vercel.app", d:"img/vertice-d.webp", m:"img/vertice-m.webp",
+    stack:["Landing page","Vercel"],
+    lead:"Página de conversão para estética automotiva de alto padrão: oficina fechada, hora marcada e laudo fotográfico de cada etapa.",
+    pts:["Agenda aberta sinalizada no topo","Serviços, localização e diferenciais numa página","Atalhos para Instagram, TikTok e YouTube"] },
+  { id:"corretor", name:"Rafael Menezes, corretor", seg:"Serviços · imóveis", type:"Site pessoal", status:"Modelo de demonstração",
+    url:"https://corretor-imovel-corretor-imovel.vercel.app", d:"img/corretor-d.webp", m:"img/corretor-m.webp",
+    stack:["Site pessoal","Simulador","Vercel"],
+    lead:"Corretor em Porto Alegre que vende método: três imóveis comparados num relatório antes de qualquer proposta.",
+    pts:["Filtro de imóveis","Simulador de financiamento","Acompanhamento até a entrega das chaves"] }
+];
+const N = P.length;
+const LIVE = (() => { try { return window.self === window.top; } catch (e) { return false; } })();
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const host = u => u ? u.replace(/^https?:\/\//, "") : "publicação em breve";
+const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+const poster = p => `<div class="lsp" style="background-image:url('${p.poster}')"><span class="nm">Living <b>Sports</b></span><div class="t">Viva a sua <b>melhor</b> versão</div><p class="s">Chuteiras, tênis, moda fitness e acessórios no Centro de Terra de Areia.</p><span class="c">Falar no WhatsApp</span></div>`;
+const shotHTML = p => (p.poster ? poster(p) : `<img class="im-d" src="${p.d}" alt="" width="800" height="506" draggable="false">`)
+  + `<img class="im-m" src="${p.m || p.vposter || p.d}" alt="" loading="lazy" draggable="false"${p.m || p.vposter ? "" : ' style="object-position:20% top"'}>`;
+const chips = p => `<span class="chip ${p.status.startsWith("Modelo") ? "demo" : "st"}">${esc(p.status)}</span><span class="chip">${esc(p.seg)}</span><span class="chip">${esc(p.type)}</span>`;
+
+/* ---------- Galeria 3D ---------- */
+const gal = document.getElementById("projetos"), ring = document.getElementById("ring"), scene = document.getElementById("scene");
+gal.style.setProperty("--n", N - 1);
+document.getElementById("ctot").textContent = ` / ${N}`;
+ring.innerHTML = P.map((p, i) => `<div class="card" data-i="${i}"><div class="bar"><i></i><i></i><i></i><u>${esc(host(p.url))}</u></div><div class="shot">${shotHTML(p)}<div class="shade"></div></div><span class="btn pri open" aria-hidden="true">Abrir prévia</span></div>`).join("");
+document.getElementById("idx").innerHTML = P.map((p, i) => `<button data-go="${i}">${esc(p.name)}</button>`).join("");
+const cards = [...ring.children];
+let pos = 0, target = 0, cur = -1, raf = 0;
+
+function sizeRing() {
+  const sh = scene.clientHeight, sw = innerWidth;
+  const w = sw < 700 ? Math.min(sw * 0.62, (sh - 36) * 390 / 780) : Math.min(sw * 0.58, 720, (sh - 10) * 800 / 532);
+  ring.style.setProperty("--cw", Math.max(220, w) + "px");
+}
+function range() {
+  const top = gal.getBoundingClientRect().top + scrollY;
+  return { top, len: Math.max(1, gal.offsetHeight - innerHeight) };
+}
+function readScroll() {
+  if (reduce()) return;
+  const { top, len } = range();
+  target = Math.min(1, Math.max(0, (scrollY - top) / len)) * (N - 1);
+}
+function draw() {
+  const W = ring.offsetWidth;
+  cards.forEach((c, i) => {
+    const d = i - pos, a = Math.abs(d), s = Math.sign(d);
+    const x = s * (a < 1 ? a * W * 0.64 : W * 0.64 + (a - 1) * W * 0.26);
+    const ry = -Math.max(-1, Math.min(1, d)) * 50;
+    const z = -Math.min(a, 3.5) * 210;
+    const op = a > 3.4 ? 0 : 1 - Math.max(0, a - 2.2) * 0.8;
+    c.style.transform = `translate3d(${x}px,0,${z}px) rotateY(${ry}deg)`;
+    c.style.opacity = op;
+    c.style.zIndex = 100 - Math.round(a * 10);
+    c.style.visibility = op <= 0 ? "hidden" : "visible";
+    c.querySelector(".shade").style.opacity = Math.min(a, 1.4) * 0.45;
+  });
+  const n = Math.round(pos);
+  if (n !== cur) setActive(n);
+}
+function setActive(n) {
+  cur = Math.max(0, Math.min(N - 1, n));
+  cards.forEach((c, i) => c.classList.toggle("on", i === cur));
+  document.getElementById("cnum").textContent = cur + 1;
+  document.querySelectorAll("#idx button").forEach((b, i) => b.setAttribute("aria-current", String(i === cur)));
+  const t = document.getElementById("gtxt"), p = P[cur];
+  t.classList.add("out");
+  setTimeout(() => {
+    document.getElementById("gname").textContent = p.name;
+    document.getElementById("gmeta").innerHTML = chips(p);
+    t.classList.remove("out");
+  }, reduce() ? 0 : 160);
+  const ib = document.querySelector(`#idx [data-go="${cur}"]`);
+  if (ib) ib.parentElement.scrollTo({ left: ib.offsetLeft - ib.parentElement.clientWidth / 2 + ib.offsetWidth / 2, behavior: "smooth" });
+}
+function loop() {
+  raf = 0;
+  const diff = target - pos;
+  pos = Math.abs(diff) < 0.001 || reduce() ? target : pos + diff * 0.14;
+  draw();
+  if (pos !== target) raf = requestAnimationFrame(loop);
+}
+const kick = () => { if (!raf) raf = requestAnimationFrame(loop); };
+function goTo(i) {
+  i = Math.max(0, Math.min(N - 1, i));
+  if (reduce()) { target = i; kick(); return; }
+  const { top, len } = range();
+  scrollTo({ top: top + (i / (N - 1)) * len, behavior: "smooth" });
+}
+let snapT = 0;
+addEventListener("scroll", () => {
+  readScroll(); kick();
+  clearTimeout(snapT);
+  snapT = setTimeout(() => {
+    const { top, len } = range();
+    if (scrollY > top + 2 && scrollY < top + len - 2 && Math.abs(target - Math.round(target)) > 0.03 && !dragging) goTo(Math.round(target));
+  }, 180);
+}, { passive: true });
+addEventListener("resize", () => { sizeRing(); readScroll(); pos = target; draw(); });
+
+document.getElementById("prev").onclick = () => goTo(cur - 1);
+document.getElementById("next").onclick = () => goTo(cur + 1);
+document.getElementById("gopen").onclick = () => openWin(cur, cards[cur]);
+document.getElementById("idx").addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) goTo(+b.dataset.go); });
+addEventListener("keydown", e => {
+  if (!ov.hidden || e.target.closest("input,textarea")) return;
+  const r = gal.getBoundingClientRect();
+  if (r.top > innerHeight * .5 || r.bottom < innerHeight * .5) return;
+  if (e.key === "ArrowRight") { e.preventDefault(); goTo(cur + 1); }
+  if (e.key === "ArrowLeft") { e.preventDefault(); goTo(cur - 1); }
+});
+
+/* arrastar de lado = passar os sites */
+let dragging = false, dx0 = 0, sy0 = 0, moved = 0, pid = null;
+scene.addEventListener("pointerdown", e => {
+  if (e.pointerType === "mouse" && e.button !== 0) return;
+  dragging = true; moved = 0; dx0 = e.clientX; sy0 = scrollY; pid = e.pointerId;
+  scene.classList.add("drag");
+});
+addEventListener("pointermove", e => {
+  if (!dragging || e.pointerId !== pid) return;
+  const dx = e.clientX - dx0; moved = Math.max(moved, Math.abs(dx));
+  if (moved < 6) return;
+  const { len } = range(), step = len / (N - 1);
+  const W = ring.offsetWidth * 0.64;
+  if (reduce()) return;
+  scrollTo({ top: sy0 - (dx / W) * step, behavior: "auto" });
+});
+const endDrag = e => {
+  if (!dragging) return;
+  dragging = false; scene.classList.remove("drag");
+  if (moved >= 6) goTo(Math.round(target));
+};
+addEventListener("pointerup", endDrag); addEventListener("pointercancel", endDrag);
+ring.addEventListener("click", e => {
+  if (moved >= 6) return;
+  const c = e.target.closest(".card"); if (!c) return;
+  const i = +c.dataset.i;
+  if (i === cur) openWin(i, c); else goTo(i);
+});
+
+/* ---------- Hero: inclinação com o mouse ---------- */
+const stack = document.getElementById("stack");
+if (matchMedia("(hover:hover)").matches) {
+  addEventListener("pointermove", e => {
+    if (reduce()) return;
+    stack.style.setProperty("--mx", (e.clientX / innerWidth - .5).toFixed(3));
+    stack.style.setProperty("--my", (e.clientY / innerHeight - .5).toFixed(3));
+  }, { passive: true });
+}
+document.querySelectorAll("[data-open]").forEach(el => {
+  const go = () => openWin(P.findIndex(p => p.id === el.dataset.open), el, el.classList.contains("phone") ? "mob" : "desk");
+  el.addEventListener("click", go);
+  el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+});
+
+/* ---------- Header ---------- */
+const hdr = document.getElementById("hdr");
+const onS = () => hdr.classList.toggle("solid", scrollY > 30);
+addEventListener("scroll", onS, { passive: true }); onS();
+
+/* ---------- Janela de prévia ---------- */
+const ov = document.getElementById("ov"), wnd = document.getElementById("wnd"), vp = document.getElementById("vp");
+let wi = 0, mode = "desk", opener = null, ox = 0, oy = 0;
+const $ = id => document.getElementById(id);
+
+function fitPhone() {
+  const ph = vp.querySelector(".ph"); if (!ph) return;
+  const s = Math.min(1, (vp.clientHeight - 40) / 864, (vp.clientWidth - 32) / 410);
+  ph.style.transform = `scale(${s})`;
+  ph.style.margin = `${(844 * s - 844) / 2}px ${(390 * s - 390) / 2}px`;
+}
+function paintVP() {
+  const p = P[wi];
+  const canLive = LIVE && p.url;
+  vp.classList.remove("loaded");
+  if (mode === "desk") {
+    const still = p.poster ? poster(p) : `<img src="${p.d}" alt="Captura de ${esc(p.name)}">`;
+    vp.innerHTML = `<div class="still">${still}</div>` + (canLive
+      ? `<iframe src="${p.url}" title="${esc(p.name)} ao vivo" loading="eager"></iframe><span class="load">Carregando o site ao vivo</span>`
+      : `<span class="load static">${p.url ? "Prévia estática · abra o site para navegar" : "Site em desenvolvimento · publicação em breve"}</span>`);
+  } else {
+    let inner;
+    if (canLive) inner = `<iframe src="${p.url}" title="${esc(p.name)} no celular"></iframe>`;
+    else if (p.video) inner = `<video src="${p.video}" poster="${p.vposter}" autoplay muted loop playsinline></video>`;
+    else if (p.m) inner = `<img src="${p.m}" alt="Captura de ${esc(p.name)} no celular">`;
+    else inner = `<img src="${p.d}" alt="" style="object-fit:cover;object-position:left top">`;
+    vp.innerHTML = `<div class="ph">${inner}</div>`;
+    vp.classList.add("loaded");
+    fitPhone();
+  }
+  const fr = vp.querySelector(".vp > iframe, #vp > iframe");
+  if (fr) fr.addEventListener("load", () => vp.classList.add("loaded"), { once: true });
+}
+function fill() {
+  const p = P[wi];
+  $("wname").textContent = p.name;
+  $("wmeta").innerHTML = chips(p);
+  $("wlead").textContent = p.lead;
+  $("wpts").innerHTML = p.pts.map(t => `<li>${esc(t)}</li>`).join("");
+  $("wstack").innerHTML = p.stack.map(t => `<span class="chip">${esc(t)}</span>`).join("");
+  $("wurl").textContent = host(p.url);
+  $("wext").hidden = !p.url; $("wvisit").hidden = !p.url;
+  if (p.url) { $("wext").href = p.url; $("wvisit").href = p.url; }
+  $("wwant").href = waLink(`Olá Leonardo! Vi o projeto ${p.name} no seu portfólio e quero um site assim para o meu negócio.`);
+  $("mdesk").setAttribute("aria-pressed", String(mode === "desk"));
+  $("mmob").setAttribute("aria-pressed", String(mode === "mob"));
+  paintVP();
+}
+function openWin(i, from, m) {
+  if (i < 0) return;
+  wi = i; mode = m || (innerWidth < 700 ? "mob" : "desk"); opener = from || null;
+  ox = oy = 0; wnd.style.translate = ""; wnd.classList.remove("max");
+  ov.hidden = false; fill();
+  document.documentElement.style.overflow = "hidden";
+  requestAnimationFrame(() => ov.classList.add("show"));
+  if (from && !reduce() && wnd.animate) {
+    const a = from.getBoundingClientRect(), b = wnd.getBoundingClientRect();
+    wnd.animate([
+      { transform: `translate(${a.left - b.left}px,${a.top - b.top}px) scale(${a.width / b.width},${a.height / b.height})`, transformOrigin: "0 0", borderRadius: "14px" },
+      { transform: "none", transformOrigin: "0 0" }
+    ], { duration: 520, easing: "cubic-bezier(.2,.75,.2,1)" });
+  }
+  setTimeout(() => $("wx").focus({ preventScroll: true }), 60);
+}
+function closeWin() {
+  if (ov.hidden) return;
+  ov.classList.remove("show");
+  document.documentElement.style.overflow = "";
+  setTimeout(() => { ov.hidden = true; vp.innerHTML = ""; }, reduce() ? 0 : 280);
+  if (opener && opener.focus) opener.focus({ preventScroll: true });
+}
+$("wx").onclick = closeWin; $("wclose").onclick = closeWin; $("wmin").onclick = closeWin;
+$("wmax").onclick = () => { wnd.classList.toggle("max"); wnd.style.translate = ""; ox = oy = 0; setTimeout(fitPhone, 30); };
+$("mdesk").onclick = () => { mode = "desk"; fill(); };
+$("mmob").onclick = () => { mode = "mob"; fill(); };
+$("wprev").onclick = () => { wi = (wi - 1 + N) % N; fill(); };
+$("wnext").onclick = () => { wi = (wi + 1) % N; fill(); };
+ov.addEventListener("click", e => { if (e.target === ov) closeWin(); });
+addEventListener("keydown", e => {
+  if (ov.hidden) return;
+  if (e.key === "Escape") closeWin();
+  if (e.key === "Tab") {
+    const f = [...wnd.querySelectorAll("button,a[href]:not([hidden]),iframe")].filter(x => x.offsetParent !== null);
+    if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+    else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+  }
+});
+addEventListener("resize", fitPhone);
+
+/* arrastar a janela pela barra */
+const tb = $("tb");
+let wd = null;
+tb.addEventListener("pointerdown", e => {
+  if (e.target.closest("button,a") || wnd.classList.contains("max") || innerWidth < 900) return;
+  wd = { x: e.clientX - ox, y: e.clientY - oy }; tb.classList.add("drag"); tb.setPointerCapture(e.pointerId);
+  vp.style.pointerEvents = "none";
+});
+tb.addEventListener("pointermove", e => { if (!wd) return; ox = e.clientX - wd.x; oy = e.clientY - wd.y; wnd.style.translate = `${ox}px ${oy}px`; });
+const endW = () => { wd = null; tb.classList.remove("drag"); vp.style.pointerEvents = ""; };
+tb.addEventListener("pointerup", endW); tb.addEventListener("pointercancel", endW);
+tb.addEventListener("dblclick", e => { if (!e.target.closest("button,a")) $("wmax").click(); });
+
+/* início */
+sizeRing(); readScroll(); pos = target; draw(); setActive(Math.round(pos));
+}
+</script>
+</body>
+</html>
